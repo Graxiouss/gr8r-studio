@@ -110,7 +110,7 @@ fn Shell(children: Children) -> impl IntoView {
 }
 
 #[component]
-fn HomePage() -> impl IntoView {
+fn home_page() -> impl IntoView {
     view! {
         <div class="page">
             <div class="ph"><div><h1>"Good morning, Tanjim"</h1><p>"Wednesday, December 23 · Here's what is happening across your workspace."</p></div></div>
@@ -146,7 +146,7 @@ fn HomePage() -> impl IntoView {
 }
 
 #[component]
-fn TasksPage() -> impl IntoView {
+fn tasks_page() -> impl IntoView {
     view! {
         <div class="page"><div class="ph"><h1>"My tasks"</h1></div>
             <section class="panel"><div class="panel-h"><h2>"All tasks"</h2></div>
@@ -162,7 +162,7 @@ fn TasksPage() -> impl IntoView {
 }
 
 #[component]
-fn ProjectsPage() -> impl IntoView {
+fn projects_page() -> impl IntoView {
     view! {
         <div class="page"><div class="ph"><h1>"Projects"</h1></div>
             <div class="project-grid">
